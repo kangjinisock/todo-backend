@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>할 일 목록</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>할 일 목록</h1>
+      <p class="subtitle">새 할 일을 추가하고 수정·삭제할 수 있습니다.</p>
+    </header>
+
+    <form class="add-form" id="addForm" autocomplete="off">
+      <label class="sr-only" for="todoInput">할 일 입력</label>
+      <input
+        type="text"
+        id="todoInput"
+        name="todo"
+        placeholder="할 일을 입력하세요"
+        maxlength="200"
+        required
+      />
+      <button type="submit" class="btn btn-primary" id="addSubmit">추가</button>
+    </form>
+
+    <p class="form-error hidden" id="addError" role="alert"></p>
+
+    <ul class="todo-list" id="todoList" aria-live="polite"></ul>
+
+    <p class="form-error hidden" id="listError" role="alert"></p>
+
+    <p class="empty" id="emptyState">할 일이 없습니다. 위에서 추가해 보세요.</p>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
